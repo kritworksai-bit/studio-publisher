@@ -1,0 +1,9 @@
+:root { color-scheme: light dark; --bg: #fafaf7; --fg: #1d1d1b; --muted: #6b6b66; --link: #2a5db0; }
+@media (prefers-color-scheme: dark) { :root { --bg: #161615; --fg: #ececE8; --muted: #9a9a94; --link: #8fb3f0; } }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.6 system-ui, "Leelawadee UI", sans-serif; }
+main { max-width: 680px; margin: 0 auto; padding: 40px 16px 64px; }
+h1 { font-size: 1.8rem; line-height: 1.2; margin: 0 0 8px; }
+h2 { font-size: 1.15rem; margin: 32px 0 8px; }
+a { color: var(--link); }
+.muted { color: var(--muted); }
+li { margin: 4px 0; }
