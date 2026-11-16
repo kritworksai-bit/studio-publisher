@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Studio Publisher sign-in</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<h1>Studio Publisher</h1>
+<p>Returning to Animation Studio on your computer… / กำลังกลับไปที่ Animation Studio ในเครื่องของคุณ…</p>
+<p><a id="go" href="http://localhost:8765/">Continue / ไปต่อ</a></p>
+</main>
+<script>
+// Facebook requires an HTTPS return address for a live app. This page only hands the sign-in result (code and
+// state in the address) straight to the studio running on this computer. Nothing is sent anywhere else.
+var to = "http://localhost:8765/oauth/facebook/callback" + location.search;
+document.getElementById("go").href = to;
+location.replace(to);
+</script>
+</body>
+</html>
